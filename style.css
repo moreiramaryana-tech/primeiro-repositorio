@@ -1,27 +1,25 @@
 img {
     width: 300px;
 }
-
 header {
-    background-color: black;
-    color:rgb(1, 138, 207)
-    text-align center
-    max-width 800px
-    margin 16px;
-    padding: 16px;
-}
-
-main {
-    background-color: blueviolet;
+    background-color: purple;
+    color: white;
+    text-align: center;
     max-width: 800px;
     margin: 0 auto;
     padding: 16px;
 }
-
+main {
+    background-color: #FFFFFF;
+    color: #183C63;
+}
 .artigo-autor {
     font-weight: bold;
 }
-
 article {
     display: flex;
+}
+
+footer {
+     max-width: 800px;
 }
